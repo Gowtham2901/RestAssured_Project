@@ -4,22 +4,26 @@ A Java-based REST API automation framework for testing Spotify APIs using Rest A
 
 Project Structure
 RestAssuredSpotifyFramework/
+
  └── src
+ 
      └── test
+     
          ├── java
-         │   ├── endpoint
-         │   │   ├── AuthEndpoint.java
-         │   │   ├── PlaylistEndpoint.java
-         │   ├── payload
-         │   │   ├── PlaylistRequest.java
-         │   │   ├── PlaylistResponse.java
-         │   ├── test
-         │   │   ├── BaseTest.java
-         │   │   ├── PlaylistTest.java
-         │   ├── utils
-         │       ├── ConfigLoader.java
-         │       ├── TokenManager.java
-         │       ├── LoggerUtil.java
+         
+           ├── endpoint
+           │   ├── AuthEndpoint.java
+           │   ├── PlaylistEndpoint.java
+           ├── payload
+           ├── PlaylistRequest.java
+           ├── PlaylistResponse.java
+           ├── test
+           ├── BaseTest.java
+           ├── PlaylistTest.java
+           ├── utils
+           ├── ConfigLoader.java
+           ├── TokenManager.java
+              ├── LoggerUtil.java
          └── resources
              ├── config.properties
              └── log4j2.xml
