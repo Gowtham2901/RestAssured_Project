@@ -1,8 +1,8 @@
-RestAssuredSpotifyFramework
+**RestAssuredSpotifyFramework**
 
 A Java-based REST API automation framework for testing Spotify APIs using Rest Assured. The framework supports testing endpoints for authentication, playlists, and more, with organized utilities for configuration, token management, and logging.
 
-Project Structure
+**Project Structure**
 RestAssuredSpotifyFramework/
 
  └── src
@@ -28,7 +28,7 @@ RestAssuredSpotifyFramework/
              ├── config.properties
              └── log4j2.xml
 
-Features
+**Features**
 
 Authentication Handling: Manage Spotify access tokens with TokenManager.
 
@@ -42,19 +42,13 @@ Logging: Detailed logs using LoggerUtil and log4j2.xml.
 
 Payload Management: Request/response POJOs in payload package.
 
-Prerequisites
-
-Java JDK 11 or higher
-
-Maven
-
-Internet connection for Spotify API
+**Prerequisites**
 
 Spotify Developer Account & registered App
 
-Getting Started
+**Getting Started**
 
-Clone the repository
+**Clone the repository**
 
 git clone https://github.com/your-username/RestAssuredSpotifyFramework.git
 cd RestAssuredSpotifyFramework
@@ -69,16 +63,16 @@ client_secret=YOUR_SPOTIFY_CLIENT_SECRET
 base_url=https://api.spotify.com/v1
 
 
-Run Tests
+**Run Tests**
 
-Using Maven:
+**Using Maven:**
 
 mvn clean test
 
 
 Or from your IDE by running test classes like PlaylistTest.
 
-How to Add a Test
+**How to Add a Test**
 
 Create a new test class in src/test/java/test.
 
@@ -88,6 +82,6 @@ Use endpoints from the endpoint package.
 
 Add assertions using TestNG or JUnit.
 
-Logging
+**Logging**
 
 Logs are configured via log4j2.xml and output to the console. You can also configure file-based logging if needed.
